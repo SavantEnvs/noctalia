@@ -1,0 +1,11 @@
+project: savantenvs/noctalia
+target: noctalia-ical-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/noctalia-ical-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_ical_parser
+    libfuzzer: true
+    timeout: 5

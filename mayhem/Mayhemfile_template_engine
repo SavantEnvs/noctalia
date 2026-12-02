@@ -1,0 +1,11 @@
+project: savantenvs/noctalia
+target: noctalia-template-engine
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/noctalia-template-engine/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_template_engine
+    libfuzzer: true
+    timeout: 5

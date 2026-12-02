@@ -1,0 +1,4 @@
+{{ colors.surface.default.hex }}
+{{ colors.primary.dark.rgb }} {{colors.error.light.hex_stripped | set_alpha: 0.5}}
+<* for name, c in colors *>{{name}}={{c.default.hex}}
+<* endfor *>

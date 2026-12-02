@@ -1,0 +1,11 @@
+project: savantenvs/noctalia
+target: noctalia-plugin-manifest
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/noctalia-plugin-manifest/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_plugin_manifest
+    libfuzzer: true
+    timeout: 5

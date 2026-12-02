@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Foo
+Name[de]=Fu
+Exec=foo --bar %U
+Icon=foo
+
+[Desktop Action new]
+Name=New\sWindow
+Exec=foo -n

@@ -1,0 +1,11 @@
+project: savantenvs/noctalia
+target: noctalia-key-file
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/noctalia-key-file/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_key_file
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/noctalia
+target: noctalia-raster-decode
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/noctalia-raster-decode/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_raster_decode
+    libfuzzer: true
+    timeout: 5

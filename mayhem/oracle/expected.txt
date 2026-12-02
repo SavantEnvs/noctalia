@@ -1,0 +1,13 @@
+time.unix: 2023-11-14 22:13
+time.bare: 10:13 PM
+time.seconds: true false
+time.blank: []
+keyfile.sections: 2
+keyfile.name: Foo Bar
+keyfile.unescape: [a b	c]
+ical.count: 3
+ical.event: Standup | Room 4 | 1700038800 | 900
+ical.event: Standup | Room 4 | 1700125200 | 900
+ical.event: Standup | Room 4 | 1700211600 | 900
+bmp: 2x1 px0=255,0,0,255 px1=0,0,255,255
+template: [surface = #123456] errors=0

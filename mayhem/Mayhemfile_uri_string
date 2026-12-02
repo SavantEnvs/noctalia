@@ -1,0 +1,11 @@
+project: savantenvs/noctalia
+target: noctalia-uri-string
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/noctalia-uri-string/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_uri_string
+    libfuzzer: true
+    timeout: 5
